@@ -1,0 +1,73 @@
+body {
+    background: color #f5f5f5;;
+}
+#wrap {
+    width:440px; height:956px;
+    background-image:url(../images/bg_sunny.jpg);
+    background-size:cover;
+    background-position:center;
+    text-align:center;
+    margin:0 auto;
+    padding-top:100px;
+}
+#wrap #top_main {
+    padding-bottom:526px;
+}
+#wrap #top_main p {
+    margin-bottom:6px;
+}
+#wrap #top_main p:nth-child(1) {
+    font-size:0.88rem;
+}
+#wrap #top_main h1 {
+    font-size:2.0rem;
+    font-weight:500;
+}
+#wrap #top_main h2 {
+    font-size:3.25rem;
+    font-weight:600;
+    width:112px; height:62px;
+    display:inline-block;
+}
+#wrap #top_main p:nth-child(4) {
+    font-size:1.13rem;
+}
+#wrap #top_main #lowhigh_temp {}
+#wrap #top_main #lowhigh_temp p {
+    display:inline-block;
+}
+#wrap #top_main #lowhigh_temp p em {}
+#wrap #notice {}
+#wrap #notice * {
+    color:#FADC1C;
+}
+#wrap #notice h2 {}
+#wrap #notice p {}
+#wrap #notice p strong {}
+#wrap #btm_time {}
+#wrap #btm_time > p {
+    font-size:0.88rem;
+    padding-bottom:12px;
+}
+#wrap #btm_time #weather_time {
+    background-color:#155FBA; display:block;
+}
+#wrap #btm_time #weather_time ol {
+    padding:10px 15px;
+    width:440px; height:86px;
+}
+#wrap #btm_time #weather_time ol .data {
+    display:inline-block;
+    margin-right:39px;
+    width:32px; height:66px;
+}
+#wrap #btm_time #weather_time ol .data:last-child {
+    margin-right:0px;
+}
+#wrap #btm_time #weather_time ol .data > * {
+}
+#wrap #btm_time #weather_time ol .data h3 {}
+#wrap #btm_time #weather_time ol .data p {
+    font-size:0.88rem;
+}
+#wrap #btm_time #weather_time ol .data p img {}
